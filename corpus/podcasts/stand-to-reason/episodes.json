@@ -1,6 +1,28 @@
 {
   "episodes": [
     {
+      "guid": "strweekly.podbean.com/cdeab63e-02aa-3248-bcea-253e71333324",
+      "mp3_url": "https://mcdn.podbean.com/mf/web/9tf7xe2jxzps9fzc/120226.mp3",
+      "path": "episodes/2026-12-02-responding-to-the-challenge-of-islam",
+      "podcast": {
+        "home_url": "https://strweekly.podbean.com/",
+        "id": "stand-to-reason",
+        "title": "Stand to Reason Weekly Podcast"
+      },
+      "podcast_page_url": "https://strweekly.podbean.com/e/responding-to-the-challenge-of-islam/",
+      "pub_date": "2026-12-02",
+      "slug": "2026-12-02-responding-to-the-challenge-of-islam",
+      "title": "Responding to the Challenge of Islam",
+      "transcript": {
+        "asr_model": "gpt-4o-mini-transcribe",
+        "json_path": "transcript.json",
+        "path": "transcript.md",
+        "source": "openai",
+        "status": "generated_asr"
+      },
+      "youtube_url": null
+    },
+    {
       "guid": "strweekly.podbean.com/19937b88-c049-355f-9484-0ce35358694b",
       "mp3_url": "https://mcdn.podbean.com/mf/web/qxbd5ebev7xpmxmb/112726.mp3",
       "path": "episodes/2026-11-27-are-we-commanded-to-have-children-even-if-were-not-financially-able",
@@ -2669,5 +2691,5 @@
     "id": "stand-to-reason",
     "title": "Stand to Reason Weekly Podcast"
   },
-  "updated_at": "2026-11-27T22:42:28Z"
+  "updated_at": "2026-12-02T12:28:33Z"
 }

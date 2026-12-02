@@ -1,6 +1,28 @@
 {
   "episodes": [
     {
+      "guid": "https://crossexamined.org/?p=104358",
+      "mp3_url": "https://media.blubrry.com/cross_examined/b/content.blubrry.com/cross_examined/IDHEF_Midweek_Podcast_Phoenix_11-30-2026.mp3",
+      "path": "episodes/2026-12-01-wes-huff-proves-god-again-plus-6-bad-moral-standards-with-phoenix-hayes",
+      "podcast": {
+        "home_url": "https://crossexamined.org/podcasts/",
+        "id": "idont-have-enough-faith",
+        "title": "I Don't Have Enough FAITH to Be an ATHEIST"
+      },
+      "podcast_page_url": "https://crossexamined.org/wes-huff-proves-god-again-plus-6-bad-moral-standards-with-phoenix-hayes/",
+      "pub_date": "2026-12-01",
+      "slug": "2026-12-01-wes-huff-proves-god-again-plus-6-bad-moral-standards-with-phoenix-hayes",
+      "title": "Wes Huff Proves God–Again!, PLUS 6 Bad Moral Standards with Phoenix Hayes",
+      "transcript": {
+        "asr_model": "gpt-4o-mini-transcribe",
+        "json_path": "transcript.json",
+        "path": "transcript.md",
+        "source": "openai",
+        "status": "generated_asr"
+      },
+      "youtube_url": null
+    },
+    {
       "guid": "https://crossexamined.org/?p=104346",
       "mp3_url": "https://media.blubrry.com/cross_examined/b/content.blubrry.com/cross_examined/IDHEF_Podcast-Skip-Heitzig_11-27-26.mp3",
       "path": "episodes/2026-11-27-soar-through-the-bible-in-2027-with-dr-skip-heitzig",
@@ -1151,5 +1173,5 @@
     "id": "idont-have-enough-faith",
     "title": "I Don't Have Enough FAITH to Be an ATHEIST"
   },
-  "updated_at": "2026-11-27T22:44:16Z"
+  "updated_at": "2026-12-02T12:30:45Z"
 }

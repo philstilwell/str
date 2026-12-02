@@ -1,0 +1,35 @@
+{
+  "audio_source": {
+    "feed_element": "encoded",
+    "player_url": "https://player.blubrry.com/id/156192741?cache=1796151428#mode-Light&border-000000&progress-000000",
+    "source": "embedded_player",
+    "source_url": "https://crossexamined.org/wes-huff-proves-god-again-plus-6-bad-moral-standards-with-phoenix-hayes/",
+    "url": "https://media.blubrry.com/cross_examined/b/content.blubrry.com/cross_examined/IDHEF_Midweek_Podcast_Phoenix_11-30-2026.mp3"
+  },
+  "created_at": "2026-12-02T12:28:35Z",
+  "description_html": "<p>What happens when one of Christianity&#8217;s most popular defenders finds himself at the center of a moral dilemma? The recent plagiarism scandal surrounding Wes Huff ignited an internet firestorm, but beneath the outrage lies a much bigger question: What makes something objectively wrong and evil in the first place? New York Times bestseller &#8216;The War [&#8230;]</p>\n<p>The post <a href=\"https://crossexamined.org/wes-huff-proves-god-again-plus-6-bad-moral-standards-with-phoenix-hayes/\">Wes Huff Proves God–Again!, PLUS 6 Bad Moral Standards with Phoenix Hayes</a> appeared first on <a href=\"https://crossexamined.org\">CrossExamined</a>.</p>",
+  "description_text": "What happens when one of Christianity’s most popular defenders finds himself at the center of a moral dilemma? The recent plagiarism scandal surrounding Wes Huff ignited an internet firestorm, but beneath the outrage lies a much bigger question: What makes something objectively wrong and evil in the first place? New York Times bestseller ‘The War […] The post Wes Huff Proves God–Again!, PLUS 6 Bad Moral Standards with Phoenix Hayes appeared first on CrossExamined .",
+  "duration": null,
+  "feed_url": "https://crossexamined.org/category/podcast/feed/",
+  "guid": "https://crossexamined.org/?p=104358",
+  "mp3_url": "https://media.blubrry.com/cross_examined/b/content.blubrry.com/cross_examined/IDHEF_Midweek_Podcast_Phoenix_11-30-2026.mp3",
+  "podcast": {
+    "home_url": "https://crossexamined.org/podcasts/",
+    "id": "idont-have-enough-faith",
+    "title": "I Don't Have Enough FAITH to Be an ATHEIST"
+  },
+  "podcast_page_url": "https://crossexamined.org/wes-huff-proves-god-again-plus-6-bad-moral-standards-with-phoenix-hayes/",
+  "pub_date": "2026-12-01",
+  "rss_transcript_tags": [],
+  "slug": "2026-12-01-wes-huff-proves-god-again-plus-6-bad-moral-standards-with-phoenix-hayes",
+  "title": "Wes Huff Proves God–Again!, PLUS 6 Bad Moral Standards with Phoenix Hayes",
+  "transcript": {
+    "asr_model": "gpt-4o-mini-transcribe",
+    "json_path": "transcript.json",
+    "path": "transcript.md",
+    "source": "openai",
+    "status": "generated_asr"
+  },
+  "updated_at": "2026-12-02T12:28:35Z",
+  "youtube_url": null
+}
