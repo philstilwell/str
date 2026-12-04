@@ -1107,18 +1107,24 @@
       "url": "https://onreason.com/episodes/2026-12-04-did-morality-change-when-jesus-came/",
       "title": "Did ethical discourse Change When Jesus Came?",
       "text": "New OnReason assessment: Did ethical discourse Change When Jesus Came?\n\nTopics: Ehrman/improvement/smuggled objectivity; 9/11/intuition/ethical perception\n\n@STRtweets @gregkoukl\n#StandToReason #Apologetics\n\nRead the assessment: https://onreason.com/episodes/2026-12-04-did-morality-change-when-jesus-came/",
-      "status": "sending",
+      "status": "submitted",
       "created_at": "2026-12-04T22:10:36Z",
       "history": [
         {
           "status": "sending",
           "at": "2026-12-04T22:11:34Z",
           "note": "Attempt claimed before asking Buffer to publish."
+        },
+        {
+          "status": "submitted",
+          "at": "2026-12-04T22:11:36Z",
+          "note": "Buffer accepted the post; awaiting confirmed publication on X."
         }
       ],
       "account_id": "1639036228656832512",
       "username": "PhilStilwe22050",
-      "buffer_channel_id": "6ac3f3fc6a5c39ccb623afb6"
+      "buffer_channel_id": "6ac3f3fc6a5c39ccb623afb6",
+      "buffer_post_id": "6b133a97a9e9f3efc0d84414"
     },
     "2026-12-04-you-do-you-nope-5-undeniable-clues-morality-is-objective-with-phoenix": {
       "url": "https://onreason.com/episodes/2026-12-04-you-do-you-nope-5-undeniable-clues-morality-is-objective-with-phoenix/",
