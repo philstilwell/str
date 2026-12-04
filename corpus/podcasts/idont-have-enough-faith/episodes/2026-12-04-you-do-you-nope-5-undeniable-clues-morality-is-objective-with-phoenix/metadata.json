@@ -1,0 +1,35 @@
+{
+  "audio_source": {
+    "feed_element": "encoded",
+    "player_url": "https://player.blubrry.com/id/156222219?cache=1796412431#mode-Light&border-000000&progress-000000",
+    "source": "embedded_player",
+    "source_url": "https://crossexamined.org/you-do-you-nope-5-undeniable-clues-morality-is-objective-with-phoenix-hayes/",
+    "url": "https://media.blubrry.com/cross_examined/b/content.blubrry.com/cross_examined/IDHEF_Podcast_Phoenix_12-04-26.mp3"
+  },
+  "created_at": "2026-12-04T22:01:32Z",
+  "description_html": "<p>Who decides what&#8217;s right and wrong? Is morality just a matter of opinion? If there&#8217;s no unchanging, objective moral law that transcends culture, tradition, governments, or personal preferences, then there is no real moral difference between love and murder– “you do you” because nothing is really right or wrong. This week, &#8216;The War on Reality&#8216; [&#8230;]</p>\n<p>The post <a href=\"https://crossexamined.org/you-do-you-nope-5-undeniable-clues-morality-is-objective-with-phoenix-hayes/\">You Do You? Nope! 5 Undeniable Clues Morality is Objective with Phoenix Hayes</a> appeared first on <a href=\"https://crossexamined.org\">CrossExamined</a>.</p>",
+  "description_text": "Who decides what’s right and wrong? Is morality just a matter of opinion? If there’s no unchanging, objective moral law that transcends culture, tradition, governments, or personal preferences, then there is no real moral difference between love and murder– “you do you” because nothing is really right or wrong. This week, ‘The War on Reality‘ […] The post You Do You? Nope! 5 Undeniable Clues Morality is Objective with Phoenix Hayes appeared first on CrossExamined .",
+  "duration": null,
+  "feed_url": "https://crossexamined.org/category/podcast/feed/",
+  "guid": "https://crossexamined.org/?p=104376",
+  "mp3_url": "https://media.blubrry.com/cross_examined/b/content.blubrry.com/cross_examined/IDHEF_Podcast_Phoenix_12-04-26.mp3",
+  "podcast": {
+    "home_url": "https://crossexamined.org/podcasts/",
+    "id": "idont-have-enough-faith",
+    "title": "I Don't Have Enough FAITH to Be an ATHEIST"
+  },
+  "podcast_page_url": "https://crossexamined.org/you-do-you-nope-5-undeniable-clues-morality-is-objective-with-phoenix-hayes/",
+  "pub_date": "2026-12-04",
+  "rss_transcript_tags": [],
+  "slug": "2026-12-04-you-do-you-nope-5-undeniable-clues-morality-is-objective-with-phoenix",
+  "title": "You Do You? Nope! 5 Undeniable Clues Morality is Objective with Phoenix Hayes",
+  "transcript": {
+    "asr_model": "gpt-4o-mini-transcribe",
+    "json_path": "transcript.json",
+    "path": "transcript.md",
+    "source": "openai",
+    "status": "generated_asr"
+  },
+  "updated_at": "2026-12-04T22:01:32Z",
+  "youtube_url": null
+}

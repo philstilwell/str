@@ -1,0 +1,28 @@
+{
+  "created_at": "2026-12-04T21:59:55Z",
+  "description_html": "Greg talks to a caller about challenges to objective morality offered by Bart Ehrman, then he answers questions about someone who claimed he went to Heaven, seeing things in the Bible right before one needs the information, and the distinction and interplay between the mind and the brain.",
+  "description_text": "Greg talks to a caller about challenges to objective morality offered by Bart Ehrman, then he answers questions about someone who claimed he went to Heaven, seeing things in the Bible right before one needs the information, and the distinction and interplay between the mind and the brain.",
+  "duration": "3480",
+  "feed_url": "https://feed.podbean.com/strweekly/feed.xml",
+  "guid": "strweekly.podbean.com/43f10dfa-0c58-3a39-9c10-b74ffbc510c5",
+  "mp3_url": "https://mcdn.podbean.com/mf/web/adpg9bnsydvsy55e/120426.mp3",
+  "podcast": {
+    "home_url": "https://strweekly.podbean.com/",
+    "id": "stand-to-reason",
+    "title": "Stand to Reason Weekly Podcast"
+  },
+  "podcast_page_url": "https://strweekly.podbean.com/e/did-morality-change-when-jesus-came/",
+  "pub_date": "2026-12-04",
+  "rss_transcript_tags": [],
+  "slug": "2026-12-04-did-morality-change-when-jesus-came",
+  "title": "Did Morality Change When Jesus Came?",
+  "transcript": {
+    "asr_model": "gpt-4o-mini-transcribe",
+    "json_path": "transcript.json",
+    "path": "transcript.md",
+    "source": "openai",
+    "status": "generated_asr"
+  },
+  "updated_at": "2026-12-04T21:59:55Z",
+  "youtube_url": null
+}

@@ -1,6 +1,28 @@
 {
   "episodes": [
     {
+      "guid": "strweekly.podbean.com/43f10dfa-0c58-3a39-9c10-b74ffbc510c5",
+      "mp3_url": "https://mcdn.podbean.com/mf/web/adpg9bnsydvsy55e/120426.mp3",
+      "path": "episodes/2026-12-04-did-morality-change-when-jesus-came",
+      "podcast": {
+        "home_url": "https://strweekly.podbean.com/",
+        "id": "stand-to-reason",
+        "title": "Stand to Reason Weekly Podcast"
+      },
+      "podcast_page_url": "https://strweekly.podbean.com/e/did-morality-change-when-jesus-came/",
+      "pub_date": "2026-12-04",
+      "slug": "2026-12-04-did-morality-change-when-jesus-came",
+      "title": "Did Morality Change When Jesus Came?",
+      "transcript": {
+        "asr_model": "gpt-4o-mini-transcribe",
+        "json_path": "transcript.json",
+        "path": "transcript.md",
+        "source": "openai",
+        "status": "generated_asr"
+      },
+      "youtube_url": null
+    },
+    {
       "guid": "strweekly.podbean.com/cdeab63e-02aa-3248-bcea-253e71333324",
       "mp3_url": "https://mcdn.podbean.com/mf/web/9tf7xe2jxzps9fzc/120226.mp3",
       "path": "episodes/2026-12-02-responding-to-the-challenge-of-islam",
@@ -2691,5 +2713,5 @@
     "id": "stand-to-reason",
     "title": "Stand to Reason Weekly Podcast"
   },
-  "updated_at": "2026-12-02T12:28:33Z"
+  "updated_at": "2026-12-04T22:01:31Z"
 }
