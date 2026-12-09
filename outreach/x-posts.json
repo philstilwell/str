@@ -1165,18 +1165,24 @@
       "url": "https://onreason.com/episodes/2026-12-08-flipping-the-script-on-the-evidence-for-christianity/",
       "title": "Flipping the Script on the Evidence for Christianity",
       "text": "New OnReason assessment: Flipping the Script on the Evidence for Christianity\n\nTopics: Likelihood-ratio apologetics; Cosmic/biological design\n\n@DrFrankTurek\n#CrossExamined #Theology\n\nRead the assessment: https://onreason.com/episodes/2026-12-08-flipping-the-script-on-the-evidence-for-christianity/",
-      "status": "sending",
+      "status": "submitted",
       "created_at": "2026-12-09T00:47:36Z",
       "history": [
         {
           "status": "sending",
           "at": "2026-12-09T00:48:29Z",
           "note": "Attempt claimed before asking Buffer to publish."
+        },
+        {
+          "status": "submitted",
+          "at": "2026-12-09T00:48:32Z",
+          "note": "Buffer accepted the post; awaiting confirmed publication on X."
         }
       ],
       "account_id": "1639036228656832512",
       "username": "PhilStilwe22050",
-      "buffer_channel_id": "6ac3f3fc6a5c39ccb623afb6"
+      "buffer_channel_id": "6ac3f3fc6a5c39ccb623afb6",
+      "buffer_post_id": "6b18a55e884685d3a003e5d8"
     }
   }
 }
