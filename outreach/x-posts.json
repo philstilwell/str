@@ -1194,18 +1194,24 @@
       "url": "https://onreason.com/episodes/2026-12-09-why-greg-alerted-people-to-the-ideological-dangers-of-marxism-and-islam/",
       "title": "Why Greg Alerted People to the Ideological Dangers of Marxism and Islam",
       "text": "New OnReason assessment: Why Greg Alerted People to the Ideological Dangers of Marxism and Islam\n\nTopics: Marxism/wokeism/threat inflation; Islam as a mortal ideological threat\n\n@STRtweets @gregkoukl\n#StandToReason #History\n\nRead the assessment: https://onreason.com/episodes/2026-12-09-why-greg-alerted-people-to-the-ideological-dangers-of-marxism-and-islam/",
-      "status": "sending",
+      "status": "submitted",
       "created_at": "2026-12-10T05:07:42Z",
       "history": [
         {
           "status": "sending",
           "at": "2026-12-10T05:08:37Z",
           "note": "Attempt claimed before asking Buffer to publish."
+        },
+        {
+          "status": "submitted",
+          "at": "2026-12-10T05:08:40Z",
+          "note": "Buffer accepted the post; awaiting confirmed publication on X."
         }
       ],
       "account_id": "1639036228656832512",
       "username": "PhilStilwe22050",
-      "buffer_channel_id": "6ac3f3fc6a5c39ccb623afb6"
+      "buffer_channel_id": "6ac3f3fc6a5c39ccb623afb6",
+      "buffer_post_id": "6b1a33d7eaf8fcd7aca686d7"
     }
   }
 }
