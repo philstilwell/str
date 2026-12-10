@@ -1,6 +1,28 @@
 {
   "episodes": [
     {
+      "guid": "strweekly.podbean.com/3e162db2-a651-39a6-8e5f-cf9df4c1ff80",
+      "mp3_url": "https://mcdn.podbean.com/mf/web/gtbqqb6w3xudkpax/120926.mp3",
+      "path": "episodes/2026-12-09-why-greg-alerted-people-to-the-ideological-dangers-of-marxism-and-islam",
+      "podcast": {
+        "home_url": "https://strweekly.podbean.com/",
+        "id": "stand-to-reason",
+        "title": "Stand to Reason Weekly Podcast"
+      },
+      "podcast_page_url": "https://strweekly.podbean.com/e/why-greg-alerted-people-to-the-ideological-dangers-of-marxism-and-islam/",
+      "pub_date": "2026-12-09",
+      "slug": "2026-12-09-why-greg-alerted-people-to-the-ideological-dangers-of-marxism-and-islam",
+      "title": "Why Greg Alerted People to the Ideological Dangers of Marxism and Islam",
+      "transcript": {
+        "asr_model": "gpt-4o-mini-transcribe",
+        "json_path": "transcript.json",
+        "path": "transcript.md",
+        "source": "openai",
+        "status": "generated_asr"
+      },
+      "youtube_url": null
+    },
+    {
       "guid": "strweekly.podbean.com/43f10dfa-0c58-3a39-9c10-b74ffbc510c5",
       "mp3_url": "https://mcdn.podbean.com/mf/web/adpg9bnsydvsy55e/120426.mp3",
       "path": "episodes/2026-12-04-did-morality-change-when-jesus-came",
@@ -2713,5 +2735,5 @@
     "id": "stand-to-reason",
     "title": "Stand to Reason Weekly Podcast"
   },
-  "updated_at": "2026-12-04T22:01:31Z"
+  "updated_at": "2026-12-10T05:02:20Z"
 }
