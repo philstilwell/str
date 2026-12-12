@@ -1223,18 +1223,24 @@
       "url": "https://onreason.com/episodes/2026-12-11-a-defense-of-the-idea-that-the-image-in-your-mind-isnt-in-your-brain/",
       "title": "A Defense of the Idea That the Image in Your Mind Isn’t in Your Brain",
       "text": "New OnReason assessment: A Defense of the Idea That the Image in Your Mind Isn’t in Your Brain\n\nTopics: Mental imagery/immaterial soul; Honor/abuse/divine obedience\n\n@STRtweets @gregkoukl\n#StandToReason #ArtificialIntelligence\n\nRead the assessment: https://onreason.com/episodes/2026-12-11-a-defense-of-the-idea-that-the-image-in-your-mind-isnt-in-your-brain/",
-      "status": "sending",
+      "status": "submitted",
       "created_at": "2026-12-12T07:13:47Z",
       "history": [
         {
           "status": "sending",
           "at": "2026-12-12T07:14:22Z",
           "note": "Attempt claimed before asking Buffer to publish."
+        },
+        {
+          "status": "submitted",
+          "at": "2026-12-12T07:14:25Z",
+          "note": "Buffer accepted the post; awaiting confirmed publication on X."
         }
       ],
       "account_id": "1639036228656832512",
       "username": "PhilStilwe22050",
-      "buffer_channel_id": "6ac3f3fc6a5c39ccb623afb6"
+      "buffer_channel_id": "6ac3f3fc6a5c39ccb623afb6",
+      "buffer_post_id": "6b1cf450bc9ba00e3250f095"
     },
     "2026-12-11-do-skeptic-scientists-best-theories-point-to-god-with-dr-stephen-c-meyer": {
       "url": "https://onreason.com/episodes/2026-12-11-do-skeptic-scientists-best-theories-point-to-god-with-dr-stephen-c-meyer/",
