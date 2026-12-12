@@ -1252,7 +1252,7 @@
       "url": "https://onreason.com/episodes/2026-12-11-do-skeptic-scientists-best-theories-point-to-god-with-dr-stephen-c-meyer/",
       "title": "Do Skeptic Scientists’ BEST Theories Point to God? with Dr. Stephen C. Meyer",
       "text": "New OnReason assessment: Do Skeptic Scientists’ BEST Theories Point to God? with Dr. Stephen C. Meyer\n\nTopics: Two-question shortcut to Christianity; Cosmic beginning as…\n\n@DrFrankTurek @StephenCMeyer\n#CrossExamined #Science\n\nRead the assessment: https://onreason.com/episodes/2026-12-11-do-skeptic-scientists-best-theories-point-to-god-with-dr-stephen-c-meyer/",
-      "status": "submitted",
+      "status": "posted",
       "created_at": "2026-12-12T07:13:47Z",
       "history": [
         {
@@ -1264,12 +1264,18 @@
           "status": "submitted",
           "at": "2026-12-12T07:14:30Z",
           "note": "Buffer accepted the post; awaiting confirmed publication on X."
+        },
+        {
+          "status": "posted",
+          "at": "2026-12-12T07:14:31Z",
+          "note": "Buffer confirmed publication on X and returned the public permalink."
         }
       ],
       "account_id": "1639036228656832512",
       "username": "PhilStilwe22050",
       "buffer_channel_id": "6ac3f3fc6a5c39ccb623afb6",
-      "buffer_post_id": "6b1cf455eb81417f37f4fe36"
+      "buffer_post_id": "6b1cf455eb81417f37f4fe36",
+      "posted_url": "https://x.com/i/web/status/2131648871348498627"
     }
   }
 }
