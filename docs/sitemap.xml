@@ -905,4 +905,14 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://onreason.com/episodes/2026-12-11-a-defense-of-the-idea-that-the-image-in-your-mind-isnt-in-your-brain/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://onreason.com/episodes/2026-12-11-do-skeptic-scientists-best-theories-point-to-god-with-dr-stephen-c-meyer/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
