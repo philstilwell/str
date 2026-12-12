@@ -1,0 +1,35 @@
+{
+  "audio_source": {
+    "feed_element": "encoded",
+    "player_url": "https://player.blubrry.com/id/156312749?cache=1797021900#mode-Light&border-000000&progress-000000",
+    "source": "embedded_player",
+    "source_url": "https://crossexamined.org/do-skeptic-scientists-best-theories-point-to-god-with-dr-stephen-c-meyer/",
+    "url": "https://media.blubrry.com/cross_examined/b/content.blubrry.com/cross_examined/IDHEF-Podcast_Steve_12-11-26.mp3"
+  },
+  "created_at": "2026-12-12T07:05:08Z",
+  "description_html": "<p>What if the very scientific theories designed to explain away the need for a Creator actually strengthen the case for His existence? After bringing the evidence for God to some of the biggest platforms in the world, including Joe Rogan and Piers Morgan, philosopher of science, Dr. Stephen C. Meyer, joins Frank to explore some [&#8230;]</p>\n<p>The post <a href=\"https://crossexamined.org/do-skeptic-scientists-best-theories-point-to-god-with-dr-stephen-c-meyer/\">Do Skeptic Scientists&#8217; BEST Theories Point to God? with Dr. Stephen C. Meyer</a> appeared first on <a href=\"https://crossexamined.org\">CrossExamined</a>.</p>",
+  "description_text": "What if the very scientific theories designed to explain away the need for a Creator actually strengthen the case for His existence? After bringing the evidence for God to some of the biggest platforms in the world, including Joe Rogan and Piers Morgan, philosopher of science, Dr. Stephen C. Meyer, joins Frank to explore some […] The post Do Skeptic Scientists’ BEST Theories Point to God? with Dr. Stephen C. Meyer appeared first on CrossExamined .",
+  "duration": null,
+  "feed_url": "https://crossexamined.org/category/podcast/feed/",
+  "guid": "https://crossexamined.org/?p=104397",
+  "mp3_url": "https://media.blubrry.com/cross_examined/b/content.blubrry.com/cross_examined/IDHEF-Podcast_Steve_12-11-26.mp3",
+  "podcast": {
+    "home_url": "https://crossexamined.org/podcasts/",
+    "id": "idont-have-enough-faith",
+    "title": "I Don't Have Enough FAITH to Be an ATHEIST"
+  },
+  "podcast_page_url": "https://crossexamined.org/do-skeptic-scientists-best-theories-point-to-god-with-dr-stephen-c-meyer/",
+  "pub_date": "2026-12-11",
+  "rss_transcript_tags": [],
+  "slug": "2026-12-11-do-skeptic-scientists-best-theories-point-to-god-with-dr-stephen-c-meyer",
+  "title": "Do Skeptic Scientists’ BEST Theories Point to God? with Dr. Stephen C. Meyer",
+  "transcript": {
+    "asr_model": "gpt-4o-mini-transcribe",
+    "json_path": "transcript.json",
+    "path": "transcript.md",
+    "source": "openai",
+    "status": "generated_asr"
+  },
+  "updated_at": "2026-12-12T07:05:08Z",
+  "youtube_url": null
+}

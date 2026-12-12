@@ -1,6 +1,28 @@
 {
   "episodes": [
     {
+      "guid": "strweekly.podbean.com/9047efcd-45d8-3eb2-8900-0ad8421d1045",
+      "mp3_url": "https://mcdn.podbean.com/mf/web/v2durzbd2sp4i54u/121126.mp3",
+      "path": "episodes/2026-12-11-a-defense-of-the-idea-that-the-image-in-your-mind-isnt-in-your-brain",
+      "podcast": {
+        "home_url": "https://strweekly.podbean.com/",
+        "id": "stand-to-reason",
+        "title": "Stand to Reason Weekly Podcast"
+      },
+      "podcast_page_url": "https://strweekly.podbean.com/e/a-defense-of-the-idea-that-the-image-in-your-mind-isn-t-in-your-brain/",
+      "pub_date": "2026-12-11",
+      "slug": "2026-12-11-a-defense-of-the-idea-that-the-image-in-your-mind-isnt-in-your-brain",
+      "title": "A Defense of the Idea That the Image in Your Mind Isn’t in Your Brain",
+      "transcript": {
+        "asr_model": "gpt-4o-mini-transcribe",
+        "json_path": "transcript.json",
+        "path": "transcript.md",
+        "source": "openai",
+        "status": "generated_asr"
+      },
+      "youtube_url": null
+    },
+    {
       "guid": "strweekly.podbean.com/3e162db2-a651-39a6-8e5f-cf9df4c1ff80",
       "mp3_url": "https://mcdn.podbean.com/mf/web/gtbqqb6w3xudkpax/120926.mp3",
       "path": "episodes/2026-12-09-why-greg-alerted-people-to-the-ideological-dangers-of-marxism-and-islam",
@@ -2735,5 +2757,5 @@
     "id": "stand-to-reason",
     "title": "Stand to Reason Weekly Podcast"
   },
-  "updated_at": "2026-12-10T05:02:20Z"
+  "updated_at": "2026-12-12T07:05:07Z"
 }

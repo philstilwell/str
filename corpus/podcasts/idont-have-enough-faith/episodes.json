@@ -1,6 +1,28 @@
 {
   "episodes": [
     {
+      "guid": "https://crossexamined.org/?p=104397",
+      "mp3_url": "https://media.blubrry.com/cross_examined/b/content.blubrry.com/cross_examined/IDHEF-Podcast_Steve_12-11-26.mp3",
+      "path": "episodes/2026-12-11-do-skeptic-scientists-best-theories-point-to-god-with-dr-stephen-c-meyer",
+      "podcast": {
+        "home_url": "https://crossexamined.org/podcasts/",
+        "id": "idont-have-enough-faith",
+        "title": "I Don't Have Enough FAITH to Be an ATHEIST"
+      },
+      "podcast_page_url": "https://crossexamined.org/do-skeptic-scientists-best-theories-point-to-god-with-dr-stephen-c-meyer/",
+      "pub_date": "2026-12-11",
+      "slug": "2026-12-11-do-skeptic-scientists-best-theories-point-to-god-with-dr-stephen-c-meyer",
+      "title": "Do Skeptic Scientists’ BEST Theories Point to God? with Dr. Stephen C. Meyer",
+      "transcript": {
+        "asr_model": "gpt-4o-mini-transcribe",
+        "json_path": "transcript.json",
+        "path": "transcript.md",
+        "source": "openai",
+        "status": "generated_asr"
+      },
+      "youtube_url": null
+    },
+    {
       "guid": "https://crossexamined.org/?p=104383",
       "mp3_url": "https://media.blubrry.com/cross_examined/b/content.blubrry.com/cross_examined/IDHEF_Midweek-Podcast_Frank-Solo_12-08-2026.mp3",
       "path": "episodes/2026-12-08-flipping-the-script-on-the-evidence-for-christianity",
@@ -1217,5 +1239,5 @@
     "id": "idont-have-enough-faith",
     "title": "I Don't Have Enough FAITH to Be an ATHEIST"
   },
-  "updated_at": "2026-12-09T00:42:50Z"
+  "updated_at": "2026-12-12T07:06:46Z"
 }

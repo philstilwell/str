@@ -1,0 +1,28 @@
+{
+  "created_at": "2026-12-12T07:03:29Z",
+  "description_html": "Greg continues to respond to the challenge to his illustration showing that the mind is immaterial, then he answers questions about how a son can honor his father when the father has hurt him, whether the Antichrist could be AI, losing one’s salvation, and God’s relationship to time.",
+  "description_text": "Greg continues to respond to the challenge to his illustration showing that the mind is immaterial, then he answers questions about how a son can honor his father when the father has hurt him, whether the Antichrist could be AI, losing one’s salvation, and God’s relationship to time.",
+  "duration": "3480",
+  "feed_url": "https://feed.podbean.com/strweekly/feed.xml",
+  "guid": "strweekly.podbean.com/9047efcd-45d8-3eb2-8900-0ad8421d1045",
+  "mp3_url": "https://mcdn.podbean.com/mf/web/v2durzbd2sp4i54u/121126.mp3",
+  "podcast": {
+    "home_url": "https://strweekly.podbean.com/",
+    "id": "stand-to-reason",
+    "title": "Stand to Reason Weekly Podcast"
+  },
+  "podcast_page_url": "https://strweekly.podbean.com/e/a-defense-of-the-idea-that-the-image-in-your-mind-isn-t-in-your-brain/",
+  "pub_date": "2026-12-11",
+  "rss_transcript_tags": [],
+  "slug": "2026-12-11-a-defense-of-the-idea-that-the-image-in-your-mind-isnt-in-your-brain",
+  "title": "A Defense of the Idea That the Image in Your Mind Isn’t in Your Brain",
+  "transcript": {
+    "asr_model": "gpt-4o-mini-transcribe",
+    "json_path": "transcript.json",
+    "path": "transcript.md",
+    "source": "openai",
+    "status": "generated_asr"
+  },
+  "updated_at": "2026-12-12T07:03:29Z",
+  "youtube_url": null
+}
