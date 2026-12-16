@@ -1,0 +1,28 @@
+{
+  "created_at": "2026-12-16T22:10:51Z",
+  "description_html": "Greg recounts a conversation he had with a former Sikh who was willing to pay a price for following Christ, then he talks to a caller about responses to various objections to the death penalty.",
+  "description_text": "Greg recounts a conversation he had with a former Sikh who was willing to pay a price for following Christ, then he talks to a caller about responses to various objections to the death penalty.",
+  "duration": "3480",
+  "feed_url": "https://feed.podbean.com/strweekly/feed.xml",
+  "guid": "strweekly.podbean.com/22ae3567-8d0e-37c3-b6e5-5e399ce371db",
+  "mp3_url": "https://mcdn.podbean.com/mf/web/4sy4qfxr2gasvkay/121626.mp3",
+  "podcast": {
+    "home_url": "https://strweekly.podbean.com/",
+    "id": "stand-to-reason",
+    "title": "Stand to Reason Weekly Podcast"
+  },
+  "podcast_page_url": "https://strweekly.podbean.com/e/he-counted-the-cost/",
+  "pub_date": "2026-12-16",
+  "rss_transcript_tags": [],
+  "slug": "2026-12-16-he-counted-the-cost",
+  "title": "He Counted the Cost",
+  "transcript": {
+    "asr_model": "gpt-4o-mini-transcribe",
+    "json_path": "transcript.json",
+    "path": "transcript.md",
+    "source": "openai",
+    "status": "generated_asr"
+  },
+  "updated_at": "2026-12-16T22:10:51Z",
+  "youtube_url": null
+}
