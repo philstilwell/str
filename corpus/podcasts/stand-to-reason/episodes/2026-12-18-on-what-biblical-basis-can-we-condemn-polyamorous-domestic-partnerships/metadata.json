@@ -1,0 +1,28 @@
+{
+  "created_at": "2026-12-18T18:52:13Z",
+  "description_html": "A caller offers some thoughts on Greg’s illustration demonstrating that minds are immaterial, then Greg answers questions about whether the disciples asked the right question when choosing Judas’s replacement, a misheard comment on the show, and the biblical basis for condemning polyamorous domestic partnerships.",
+  "description_text": "A caller offers some thoughts on Greg’s illustration demonstrating that minds are immaterial, then Greg answers questions about whether the disciples asked the right question when choosing Judas’s replacement, a misheard comment on the show, and the biblical basis for condemning polyamorous domestic partnerships.",
+  "duration": "3480",
+  "feed_url": "https://feed.podbean.com/strweekly/feed.xml",
+  "guid": "strweekly.podbean.com/b6234bc2-9bd6-34a2-9030-fb53809ee9bc",
+  "mp3_url": "https://mcdn.podbean.com/mf/web/y7dvw43a832cm8am/121826.mp3",
+  "podcast": {
+    "home_url": "https://strweekly.podbean.com/",
+    "id": "stand-to-reason",
+    "title": "Stand to Reason Weekly Podcast"
+  },
+  "podcast_page_url": "https://strweekly.podbean.com/e/on-what-biblical-basis-can-we-condemn-polyamorous-domestic-partnerships/",
+  "pub_date": "2026-12-18",
+  "rss_transcript_tags": [],
+  "slug": "2026-12-18-on-what-biblical-basis-can-we-condemn-polyamorous-domestic-partnerships",
+  "title": "On What Biblical Basis Can We Condemn Polyamorous Domestic Partnerships?",
+  "transcript": {
+    "asr_model": "gpt-4o-mini-transcribe",
+    "json_path": "transcript.json",
+    "path": "transcript.md",
+    "source": "openai",
+    "status": "generated_asr"
+  },
+  "updated_at": "2026-12-18T18:52:13Z",
+  "youtube_url": null
+}

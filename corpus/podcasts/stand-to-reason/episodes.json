@@ -1,6 +1,28 @@
 {
   "episodes": [
     {
+      "guid": "strweekly.podbean.com/b6234bc2-9bd6-34a2-9030-fb53809ee9bc",
+      "mp3_url": "https://mcdn.podbean.com/mf/web/y7dvw43a832cm8am/121826.mp3",
+      "path": "episodes/2026-12-18-on-what-biblical-basis-can-we-condemn-polyamorous-domestic-partnerships",
+      "podcast": {
+        "home_url": "https://strweekly.podbean.com/",
+        "id": "stand-to-reason",
+        "title": "Stand to Reason Weekly Podcast"
+      },
+      "podcast_page_url": "https://strweekly.podbean.com/e/on-what-biblical-basis-can-we-condemn-polyamorous-domestic-partnerships/",
+      "pub_date": "2026-12-18",
+      "slug": "2026-12-18-on-what-biblical-basis-can-we-condemn-polyamorous-domestic-partnerships",
+      "title": "On What Biblical Basis Can We Condemn Polyamorous Domestic Partnerships?",
+      "transcript": {
+        "asr_model": "gpt-4o-mini-transcribe",
+        "json_path": "transcript.json",
+        "path": "transcript.md",
+        "source": "openai",
+        "status": "generated_asr"
+      },
+      "youtube_url": null
+    },
+    {
       "guid": "strweekly.podbean.com/22ae3567-8d0e-37c3-b6e5-5e399ce371db",
       "mp3_url": "https://mcdn.podbean.com/mf/web/4sy4qfxr2gasvkay/121626.mp3",
       "path": "episodes/2026-12-16-he-counted-the-cost",
@@ -2779,5 +2801,5 @@
     "id": "stand-to-reason",
     "title": "Stand to Reason Weekly Podcast"
   },
-  "updated_at": "2026-12-16T22:12:31Z"
+  "updated_at": "2026-12-18T18:53:51Z"
 }

@@ -1,0 +1,35 @@
+{
+  "audio_source": {
+    "feed_element": "encoded",
+    "player_url": "https://player.blubrry.com/id/156353974?cache=1797614263#mode-Light&border-000000&progress-000000",
+    "source": "embedded_player",
+    "source_url": "https://crossexamined.org/a-modern-day-herod-james-talaricos-twisted-christmas-hilarious-holiday-tips-for-men/",
+    "url": "https://media.blubrry.com/cross_examined/b/content.blubrry.com/cross_examined/IDHEF_Podcast-Frank-Solo_12-18-26.mp3"
+  },
+  "created_at": "2026-12-18T18:53:52Z",
+  "description_html": "<p>﻿ How often do politicians pull Bible verses out of context to score political points? And how would Jesus respond to some of the claims being made in His name today? In this week&#8217;s solo episode, Frank takes on a two-minute clip from James Talarico that puts a political spin on the Christmas story. But [&#8230;]</p>\n<p>The post <a href=\"https://crossexamined.org/a-modern-day-herod-james-talaricos-twisted-christmas-hilarious-holiday-tips-for-men/\">A Modern-Day Herod? James Talarico&#8217;s Twisted Christmas (+ Hilarious Holiday Tips for Men!)</a> appeared first on <a href=\"https://crossexamined.org\">CrossExamined</a>.</p>",
+  "description_text": "﻿ How often do politicians pull Bible verses out of context to score political points? And how would Jesus respond to some of the claims being made in His name today? In this week’s solo episode, Frank takes on a two-minute clip from James Talarico that puts a political spin on the Christmas story. But […] The post A Modern-Day Herod? James Talarico’s Twisted Christmas (+ Hilarious Holiday Tips for Men!) appeared first on CrossExamined .",
+  "duration": null,
+  "feed_url": "https://crossexamined.org/category/podcast/feed/",
+  "guid": "https://crossexamined.org/?p=104421",
+  "mp3_url": "https://media.blubrry.com/cross_examined/b/content.blubrry.com/cross_examined/IDHEF_Podcast-Frank-Solo_12-18-26.mp3",
+  "podcast": {
+    "home_url": "https://crossexamined.org/podcasts/",
+    "id": "idont-have-enough-faith",
+    "title": "I Don't Have Enough FAITH to Be an ATHEIST"
+  },
+  "podcast_page_url": "https://crossexamined.org/a-modern-day-herod-james-talaricos-twisted-christmas-hilarious-holiday-tips-for-men/",
+  "pub_date": "2026-12-18",
+  "rss_transcript_tags": [],
+  "slug": "2026-12-18-a-modern-day-herod-james-talaricos-twisted-christmas-hilarious-holiday",
+  "title": "A Modern-Day Herod? James Talarico’s Twisted Christmas (+ Hilarious Holiday Tips for Men!)",
+  "transcript": {
+    "asr_model": "gpt-4o-mini-transcribe",
+    "json_path": "transcript.json",
+    "path": "transcript.md",
+    "source": "openai",
+    "status": "generated_asr"
+  },
+  "updated_at": "2026-12-18T18:53:52Z",
+  "youtube_url": null
+}
