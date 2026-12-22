@@ -1397,9 +1397,18 @@
       "url": "https://onreason.com/episodes/2026-12-22-do-aliens-ufos-disprove-god-with-dr-casey-luskin/",
       "title": "Do Aliens & UFOs Disprove God? with Dr. Casey Luskin",
       "text": "New OnReason assessment: Do Aliens & UFOs Disprove God? with Dr. Casey Luskin\n\nTopics: ethical-aversion diagnosis of atheism; Abiogenesis-to-design overreach\n\n@DrFrankTurek\n#CrossExamined #Apologetics\n\nRead the assessment: https://onreason.com/episodes/2026-12-22-do-aliens-ufos-disprove-god-with-dr-casey-luskin/",
-      "status": "pending",
+      "status": "sending",
       "created_at": "2026-12-22T20:31:23Z",
-      "history": []
+      "history": [
+        {
+          "status": "sending",
+          "at": "2026-12-22T20:32:25Z",
+          "note": "Attempt claimed before asking Buffer to publish."
+        }
+      ],
+      "account_id": "1639036228656832512",
+      "username": "PhilStilwe22050",
+      "buffer_channel_id": "6ac3f3fc6a5c39ccb623afb6"
     }
   }
 }
