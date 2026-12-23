@@ -1,6 +1,28 @@
 {
   "episodes": [
     {
+      "guid": "strweekly.podbean.com/70a05b25-b1d0-3be2-8655-35c5aa54af41",
+      "mp3_url": "https://mcdn.podbean.com/mf/web/7w4qji8izgrtjyws/122326.mp3",
+      "path": "episodes/2026-12-23-how-should-christians-think-about-artificial-intelligence",
+      "podcast": {
+        "home_url": "https://strweekly.podbean.com/",
+        "id": "stand-to-reason",
+        "title": "Stand to Reason Weekly Podcast"
+      },
+      "podcast_page_url": "https://strweekly.podbean.com/e/how-should-christians-think-about-artificial-intelligence/",
+      "pub_date": "2026-12-23",
+      "slug": "2026-12-23-how-should-christians-think-about-artificial-intelligence",
+      "title": "How Should Christians Think About Artificial Intelligence?",
+      "transcript": {
+        "asr_model": "gpt-4o-mini-transcribe",
+        "json_path": "transcript.json",
+        "path": "transcript.md",
+        "source": "openai",
+        "status": "generated_asr"
+      },
+      "youtube_url": null
+    },
+    {
       "guid": "strweekly.podbean.com/b6234bc2-9bd6-34a2-9030-fb53809ee9bc",
       "mp3_url": "https://mcdn.podbean.com/mf/web/y7dvw43a832cm8am/121826.mp3",
       "path": "episodes/2026-12-18-on-what-biblical-basis-can-we-condemn-polyamorous-domestic-partnerships",
@@ -2801,5 +2823,5 @@
     "id": "stand-to-reason",
     "title": "Stand to Reason Weekly Podcast"
   },
-  "updated_at": "2026-12-18T18:53:51Z"
+  "updated_at": "2026-12-23T19:57:54Z"
 }

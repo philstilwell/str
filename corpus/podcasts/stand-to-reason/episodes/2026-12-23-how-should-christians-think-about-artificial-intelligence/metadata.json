@@ -1,0 +1,28 @@
+{
+  "created_at": "2026-12-23T19:56:10Z",
+  "description_html": "Greg chats with callers about how Christians should think about the different implications of artificial intelligence and whether birth control is wrong because it changes the way a woman’s body is supposed to work, then he talks about why Jesus came to earth.",
+  "description_text": "Greg chats with callers about how Christians should think about the different implications of artificial intelligence and whether birth control is wrong because it changes the way a woman’s body is supposed to work, then he talks about why Jesus came to earth.",
+  "duration": "3480",
+  "feed_url": "https://feed.podbean.com/strweekly/feed.xml",
+  "guid": "strweekly.podbean.com/70a05b25-b1d0-3be2-8655-35c5aa54af41",
+  "mp3_url": "https://mcdn.podbean.com/mf/web/7w4qji8izgrtjyws/122326.mp3",
+  "podcast": {
+    "home_url": "https://strweekly.podbean.com/",
+    "id": "stand-to-reason",
+    "title": "Stand to Reason Weekly Podcast"
+  },
+  "podcast_page_url": "https://strweekly.podbean.com/e/how-should-christians-think-about-artificial-intelligence/",
+  "pub_date": "2026-12-23",
+  "rss_transcript_tags": [],
+  "slug": "2026-12-23-how-should-christians-think-about-artificial-intelligence",
+  "title": "How Should Christians Think About Artificial Intelligence?",
+  "transcript": {
+    "asr_model": "gpt-4o-mini-transcribe",
+    "json_path": "transcript.json",
+    "path": "transcript.md",
+    "source": "openai",
+    "status": "generated_asr"
+  },
+  "updated_at": "2026-12-23T19:56:10Z",
+  "youtube_url": null
+}
