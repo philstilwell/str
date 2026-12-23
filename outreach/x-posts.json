@@ -1426,18 +1426,24 @@
       "url": "https://onreason.com/episodes/2026-12-23-how-should-christians-think-about-artificial-intelligence/",
       "title": "How Should Christians Think About Artificial Intelligence?",
       "text": "New OnReason assessment: How Should Christians Think About Artificial Intelligence?\n\nTopics: AI consciousness/intelligence; AI extinction/divine sovereignty\n\n@STRtweets @gregkoukl\n#StandToReason #ArtificialIntelligence\n\nRead the assessment: https://onreason.com/episodes/2026-12-23-how-should-christians-think-about-artificial-intelligence/",
-      "status": "sending",
+      "status": "submitted",
       "created_at": "2026-12-23T20:02:23Z",
       "history": [
         {
           "status": "sending",
           "at": "2026-12-23T20:03:20Z",
           "note": "Attempt claimed before asking Buffer to publish."
+        },
+        {
+          "status": "submitted",
+          "at": "2026-12-23T20:03:23Z",
+          "note": "Buffer accepted the post; awaiting confirmed publication on X."
         }
       ],
       "account_id": "1639036228656832512",
       "username": "PhilStilwe22050",
-      "buffer_channel_id": "6ac3f3fc6a5c39ccb623afb6"
+      "buffer_channel_id": "6ac3f3fc6a5c39ccb623afb6",
+      "buffer_post_id": "6b2c290a3bd26f9f13f55b90"
     }
   }
 }
