@@ -1,0 +1,35 @@
+{
+  "audio_source": {
+    "feed_element": "encoded",
+    "player_url": "https://player.blubrry.com/id/156400368?cache=1798046693#mode-Light&border-000000&progress-000000",
+    "source": "embedded_player",
+    "source_url": "https://crossexamined.org/santa-christmas-trees-and-reindeer-pagan-or-christian-with-bill-federer-2/",
+    "url": "https://media.blubrry.com/cross_examined/b/content.blubrry.com/cross_examined/IDHEF_Podcast-XmasEncore_Bill_12-25-26.mp3"
+  },
+  "created_at": "2026-12-25T19:47:52Z",
+  "description_html": "<p>Have you ever wondered where Christmas traditions come from? Better yet, is there any CHRISTIAN truth to these traditions, or are they all rooted in paganism? And what&#8217;s the deal with Santa Claus? Where did he come from and how did he become such a legend in the hearts and minds of both children and [&#8230;]</p>\n<p>The post <a href=\"https://crossexamined.org/santa-christmas-trees-and-reindeer-pagan-or-christian-with-bill-federer-2/\">Santa, Christmas Trees, and Reindeer: Pagan or Christian? with Bill Federer</a> appeared first on <a href=\"https://crossexamined.org\">CrossExamined</a>.</p>",
+  "description_text": "Have you ever wondered where Christmas traditions come from? Better yet, is there any CHRISTIAN truth to these traditions, or are they all rooted in paganism? And what’s the deal with Santa Claus? Where did he come from and how did he become such a legend in the hearts and minds of both children and […] The post Santa, Christmas Trees, and Reindeer: Pagan or Christian? with Bill Federer appeared first on CrossExamined .",
+  "duration": null,
+  "feed_url": "https://crossexamined.org/category/podcast/feed/",
+  "guid": "https://crossexamined.org/?p=104443",
+  "mp3_url": "https://media.blubrry.com/cross_examined/b/content.blubrry.com/cross_examined/IDHEF_Podcast-XmasEncore_Bill_12-25-26.mp3",
+  "podcast": {
+    "home_url": "https://crossexamined.org/podcasts/",
+    "id": "idont-have-enough-faith",
+    "title": "I Don't Have Enough FAITH to Be an ATHEIST"
+  },
+  "podcast_page_url": "https://crossexamined.org/santa-christmas-trees-and-reindeer-pagan-or-christian-with-bill-federer-2/",
+  "pub_date": "2026-12-25",
+  "rss_transcript_tags": [],
+  "slug": "2026-12-25-santa-christmas-trees-and-reindeer-pagan-or-christian-with-bill-federer",
+  "title": "Santa, Christmas Trees, and Reindeer: Pagan or Christian? with Bill Federer",
+  "transcript": {
+    "asr_model": "gpt-4o-mini-transcribe",
+    "json_path": "transcript.json",
+    "path": "transcript.md",
+    "source": "openai",
+    "status": "generated_asr"
+  },
+  "updated_at": "2026-12-25T19:47:52Z",
+  "youtube_url": null
+}
