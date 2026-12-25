@@ -1455,9 +1455,18 @@
       "url": "https://onreason.com/episodes/2026-12-25-santa-christmas-trees-and-reindeer-pagan-or-christian-with-bill-federer/",
       "title": "Santa, Christmas Trees, and Reindeer: Pagan or Christian? with Bill Federer",
       "text": "New OnReason assessment: Santa, Christmas Trees, and Reindeer: Pagan or Christian? with Bill Federer\n\nTopics: December 25 birth-date inference; Saint Nicholas/secret gift customs\n\n@DrFrankTurek\n#CrossExamined #Apologetics\n\nRead the assessment: https://onreason.com/episodes/2026-12-25-santa-christmas-trees-and-reindeer-pagan-or-christian-with-bill-federer/",
-      "status": "pending",
+      "status": "sending",
       "created_at": "2026-12-25T19:54:01Z",
-      "history": []
+      "history": [
+        {
+          "status": "sending",
+          "at": "2026-12-25T19:55:03Z",
+          "note": "Attempt claimed before asking Buffer to publish."
+        }
+      ],
+      "account_id": "1639036228656832512",
+      "username": "PhilStilwe22050",
+      "buffer_channel_id": "6ac3f3fc6a5c39ccb623afb6"
     }
   }
 }
