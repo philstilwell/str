@@ -950,4 +950,9 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://onreason.com/episodes/2026-12-29-reacting-to-the-3-most-viral-q-a-moments-of-the-year-with-tytus-jones/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
