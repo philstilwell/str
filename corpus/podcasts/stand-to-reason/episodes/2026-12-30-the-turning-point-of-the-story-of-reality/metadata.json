@@ -1,0 +1,28 @@
+{
+  "created_at": "2026-12-30T20:45:37Z",
+  "description_html": "n this talk from STR’s Reality Student Apologetics Conference, Greg talks about the two most important events in the most important week in history, explaining why Jesus came, the two things he did to rescue us, why he is the only way, and why his resurrection fits the historical evidence.",
+  "description_text": "n this talk from STR’s Reality Student Apologetics Conference, Greg talks about the two most important events in the most important week in history, explaining why Jesus came, the two things he did to rescue us, why he is the only way, and why his resurrection fits the historical evidence.",
+  "duration": "3480",
+  "feed_url": "https://feed.podbean.com/strweekly/feed.xml",
+  "guid": "strweekly.podbean.com/62462953-c89b-395b-a060-aefb996f67ce",
+  "mp3_url": "https://mcdn.podbean.com/mf/web/ehq525b3i8n8b9ck/123026.mp3",
+  "podcast": {
+    "home_url": "https://strweekly.podbean.com/",
+    "id": "stand-to-reason",
+    "title": "Stand to Reason Weekly Podcast"
+  },
+  "podcast_page_url": "https://strweekly.podbean.com/e/the-turning-point-of-the-story-of-reality/",
+  "pub_date": "2026-12-30",
+  "rss_transcript_tags": [],
+  "slug": "2026-12-30-the-turning-point-of-the-story-of-reality",
+  "title": "The Turning Point of the Story of Reality",
+  "transcript": {
+    "asr_model": "gpt-4o-mini-transcribe",
+    "json_path": "transcript.json",
+    "path": "transcript.md",
+    "source": "openai",
+    "status": "generated_asr"
+  },
+  "updated_at": "2026-12-30T20:45:37Z",
+  "youtube_url": null
+}

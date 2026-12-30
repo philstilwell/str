@@ -1,6 +1,28 @@
 {
   "episodes": [
     {
+      "guid": "strweekly.podbean.com/62462953-c89b-395b-a060-aefb996f67ce",
+      "mp3_url": "https://mcdn.podbean.com/mf/web/ehq525b3i8n8b9ck/123026.mp3",
+      "path": "episodes/2026-12-30-the-turning-point-of-the-story-of-reality",
+      "podcast": {
+        "home_url": "https://strweekly.podbean.com/",
+        "id": "stand-to-reason",
+        "title": "Stand to Reason Weekly Podcast"
+      },
+      "podcast_page_url": "https://strweekly.podbean.com/e/the-turning-point-of-the-story-of-reality/",
+      "pub_date": "2026-12-30",
+      "slug": "2026-12-30-the-turning-point-of-the-story-of-reality",
+      "title": "The Turning Point of the Story of Reality",
+      "transcript": {
+        "asr_model": "gpt-4o-mini-transcribe",
+        "json_path": "transcript.json",
+        "path": "transcript.md",
+        "source": "openai",
+        "status": "generated_asr"
+      },
+      "youtube_url": null
+    },
+    {
       "guid": "strweekly.podbean.com/70a05b25-b1d0-3be2-8655-35c5aa54af41",
       "mp3_url": "https://mcdn.podbean.com/mf/web/7w4qji8izgrtjyws/122326.mp3",
       "path": "episodes/2026-12-23-how-should-christians-think-about-artificial-intelligence",
@@ -2823,5 +2845,5 @@
     "id": "stand-to-reason",
     "title": "Stand to Reason Weekly Podcast"
   },
-  "updated_at": "2026-12-23T19:57:54Z"
+  "updated_at": "2026-12-30T20:47:14Z"
 }
