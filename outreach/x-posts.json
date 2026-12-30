@@ -1513,9 +1513,18 @@
       "url": "https://onreason.com/episodes/2026-12-30-the-turning-point-of-the-story-of-reality/",
       "title": "The Turning Point of the Story of Reality",
       "text": "New OnReason assessment: The Turning Point of the Story of Reality\n\nTopics: Incarnation-as-execution-purpose; Penal-substitutionary-transfer\n\n@STRtweets @gregkoukl\n#StandToReason #Theology\n\nRead the assessment: https://onreason.com/episodes/2026-12-30-the-turning-point-of-the-story-of-reality/",
-      "status": "pending",
+      "status": "sending",
       "created_at": "2026-12-30T20:51:37Z",
-      "history": []
+      "history": [
+        {
+          "status": "sending",
+          "at": "2026-12-30T20:52:37Z",
+          "note": "Attempt claimed before asking Buffer to publish."
+        }
+      ],
+      "account_id": "1639036228656832512",
+      "username": "PhilStilwe22050",
+      "buffer_channel_id": "6ac3f3fc6a5c39ccb623afb6"
     }
   }
 }
