@@ -1,8 +1,8 @@
-name: Create missing transcript critiques
+name: ONREASON - Publish podcast assessments and share on X
 
 on:
   workflow_run:
-    workflows: ["Ingest podcast episodes"]
+    workflows: ["ONREASON - Find and transcribe new podcast episodes"]
     types: [completed]
     branches: [main]
   schedule:

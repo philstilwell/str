@@ -51,7 +51,9 @@ Each issue includes the podcast, episode title, release date, transcript status,
 
 ## Scheduled Critique Generation
 
-`.github/workflows/critiques.yml` starts when the `Ingest podcast episodes` workflow completes successfully, so critique generation follows the actual availability of committed transcripts instead of assuming ingestion finishes within a fixed window. A daily `16:15 UTC` schedule remains as an idempotent recovery sweep, and manual dispatch remains available. Each run finds every episode whose transcript status is `found_official` or `generated_asr` and whose `docs/episodes/<slug>/index.html` page is missing.
+[ONREASON - Find and transcribe new podcast episodes](.github/workflows/ingest.yml) checks the feeds daily at `14:15 UTC`. When that check succeeds, [ONREASON - Publish podcast assessments and share on X](.github/workflows/critiques.yml) starts automatically. It also checks for missing assessments daily at `16:15 UTC` and can be run manually. Each run finds every episode whose transcript status is `found_official` or `generated_asr` and whose `docs/episodes/<slug>/index.html` page is missing.
+
+GitHub normally marks the [ONREASON retry job](.github/workflows/recover-startup-failures.yml) as skipped. It runs only when GitHub reports that the assessment workflow or site deployment failed to start.
 
 For each missing page, the workflow uses structured model output to create five transcript-grounded critique sections plus a two-part overall assessment: a dark epistemic-reality rebuke and a dark red challenge section aimed at the weakest points in the transcript. It verifies direct quotes against the stored transcript, resolves research anchors only from `research/source-index.json`, retries drafts that fail a quality check, and renders each episode page atomically before any non-API site-wide refresh runs.
 

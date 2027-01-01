@@ -348,10 +348,14 @@ def test_homepage_refresh_adds_calendar_period_archive(tmp_path):
 def test_critique_workflow_follows_successful_ingest_with_scheduled_recovery_sweep():
     ingest = Path(".github/workflows/ingest.yml").read_text(encoding="utf-8")
     critiques = Path(".github/workflows/critiques.yml").read_text(encoding="utf-8")
+    recovery = Path(".github/workflows/recover-startup-failures.yml").read_text(encoding="utf-8")
+    ingest_name = ingest.splitlines()[0].removeprefix("name: ")
+    critique_name = critiques.splitlines()[0].removeprefix("name: ")
 
     assert 'cron: "15 14 * * *"' in ingest
     assert "9:15 EST / 10:15 EDT" in ingest
-    assert 'workflows: ["Ingest podcast episodes"]' in critiques
+    assert f'workflows: ["{ingest_name}"]' in critiques
+    assert f"      - {critique_name}" in recovery.splitlines()
     assert "types: [completed]" in critiques
     assert "branches: [main]" in critiques
     assert "github.event.workflow_run.conclusion == 'success'" in critiques

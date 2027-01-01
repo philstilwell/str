@@ -1,4 +1,4 @@
-name: Ingest podcast episodes
+name: ONREASON - Find and transcribe new podcast episodes
 
 on:
   schedule:

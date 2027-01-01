@@ -1,9 +1,9 @@
-name: Recover workflow startup failures
+name: ONREASON - Retry only if assessments or site deployment fail to start
 
 on:
   workflow_run:
     workflows:
-      - Create missing transcript critiques
+      - ONREASON - Publish podcast assessments and share on X
       - pages build and deployment
     types: [completed]
 
