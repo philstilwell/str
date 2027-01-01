@@ -1,0 +1,35 @@
+{
+  "audio_source": {
+    "feed_element": "encoded",
+    "player_url": "https://player.blubrry.com/id/156797227?cache=1798652658#mode-Light&border-000000&progress-000000",
+    "source": "embedded_player",
+    "source_url": "https://crossexamined.org/how-can-you-help-persecuted-christians-in-nigeria-with-matt-faraci/",
+    "url": "https://media.blubrry.com/cross_examined/b/content.blubrry.com/cross_examined/IDHEF_Podcast-Mike_Feraci-1-1-27-Podcast_Mix_with_Ads.mp3"
+  },
+  "created_at": "2027-01-01T21:18:38Z",
+  "description_html": "<p>What&#8217;s going on in Nigeria? With over 20,000 Christian churches recently destroyed and countless lives lost, the world seems oblivious to this humanitarian crisis. Is there anything we can do to help? Matthew Faraci, executive producer of &#8216;The Chosen&#8217; and founder of Torch QRF, an organization dedicated to preventing attacks on persecuted Christians, joins Frank [&#8230;]</p>\n<p>The post <a href=\"https://crossexamined.org/how-can-you-help-persecuted-christians-in-nigeria-with-matt-faraci/\">How Can You Help Persecuted Christians in Nigeria? with Matt Faraci</a> appeared first on <a href=\"https://crossexamined.org\">CrossExamined</a>.</p>",
+  "description_text": "What’s going on in Nigeria? With over 20,000 Christian churches recently destroyed and countless lives lost, the world seems oblivious to this humanitarian crisis. Is there anything we can do to help? Matthew Faraci, executive producer of ‘The Chosen’ and founder of Torch QRF, an organization dedicated to preventing attacks on persecuted Christians, joins Frank […] The post How Can You Help Persecuted Christians in Nigeria? with Matt Faraci appeared first on CrossExamined .",
+  "duration": null,
+  "feed_url": "https://crossexamined.org/category/podcast/feed/",
+  "guid": "https://crossexamined.org/?p=104471",
+  "mp3_url": "https://media.blubrry.com/cross_examined/b/content.blubrry.com/cross_examined/IDHEF_Podcast-Mike_Feraci-1-1-27-Podcast_Mix_with_Ads.mp3",
+  "podcast": {
+    "home_url": "https://crossexamined.org/podcasts/",
+    "id": "idont-have-enough-faith",
+    "title": "I Don't Have Enough FAITH to Be an ATHEIST"
+  },
+  "podcast_page_url": "https://crossexamined.org/how-can-you-help-persecuted-christians-in-nigeria-with-matt-faraci/",
+  "pub_date": "2027-01-01",
+  "rss_transcript_tags": [],
+  "slug": "2027-01-01-how-can-you-help-persecuted-christians-in-nigeria-with-matt-faraci",
+  "title": "How Can You Help Persecuted Christians in Nigeria? with Matt Faraci",
+  "transcript": {
+    "asr_model": "gpt-4o-mini-transcribe",
+    "json_path": "transcript.json",
+    "path": "transcript.md",
+    "source": "openai",
+    "status": "generated_asr"
+  },
+  "updated_at": "2027-01-01T21:18:38Z",
+  "youtube_url": null
+}
